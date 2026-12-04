@@ -1,0 +1,23 @@
+# 运行产物与一次性测试：后台进程日志、模型回答落盘、cron 临时文件、本地测试探针
+out/
+test/
+
+# 运行时状态：第一次写才生成（persona 写记忆、todo 写清单、--weixin 扫码），出厂没有这些文件
+conf/MEMORY.md
+conf/USER.md
+conf/TODO.json
+conf/weixin_auth.json
+conf/weixin_chats.json
+conf/.state.lock
+conf/.*.tmp
+
+# 会话记录与字节码
+sessions/
+__pycache__/
+*.pyc
+
+# pack.py 打出来的整包快照
+mini_agent.md
+
+# 打包脚本本体
+pack.py

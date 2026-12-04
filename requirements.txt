@@ -1,0 +1,7 @@
+pyyaml>=6.0.4
+openai>=3.60
+mcp>=2.3
+pypdf>=7.2
+openpyxl>=3.1.5
+wechatbot-sdk>=0.3.0
+qrcode>=8.2
